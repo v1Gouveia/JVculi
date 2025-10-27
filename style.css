@@ -1,0 +1,109 @@
+/* Importei as fontes que não tinha. */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Lato:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #222222;
+    color: #ffffff;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex-grow: 1;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #B08968;
+    margin-bottom: 15px;
+}
+
+a {
+    color: #B08968;
+    text-decoration: none;
+}
+
+
+.header {
+    background-color: #B08968;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2em;
+    font-weight: 700;
+    color: #222222;
+}
+
+.header nav a {
+    color: #222222;
+    margin: 0 15px;
+    font-weight: 700;
+}
+
+.header .user-icons a {
+    color: #222222;
+    margin-left: 15px;
+    font-weight: 700;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #580000;
+    color: #ffffff;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: #B08968;
+    color: #222222;
+}
+
+.hero {
+    background-color: #1C2541;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #1C2541;
+    font-size: 0.9em;
+}
